@@ -1,10 +1,12 @@
-Linuxtrack is a software bringing headtracking to Linux and Mac OS X. For that purpose you can utilize webcam, wiimote or TrackIR 2 to 5.
+# Linux Track 
+
+Linuxtrack is a software bringing head-tracking to Linux and Mac OS X. For that purpose you can utilize webcam, wiimote or TrackIR 2 to 5.
 
 At the moment, Linuxtrack is available in form of universal package, that should fit most linux distributions and .dmg package for MacOS X (go directly to Downloads page to get the package).
 
 Linuxtrack contains simple interface allowing you to incorporate it into your programs.
 
-Software utilizing linuxtrack include XPlane (via a plugin), FlightGear (ltr_pipe with a nasal script) and Wine games support is support is available too.
+Software utilizing linuxtrack include X Plane (via a plugin), FlightGear (ltr_pipe with a nasal script) and Wine games support is support is available too.
 
 Please note that this project is currently in the BETA state. If you find a bug or see a possible improvement, please take a few minutes to file an issue so it can be taken care of.
 
@@ -18,7 +20,10 @@ Thank you,
 
 Michal
 
-Announcements
+[Donate via paypal](https://www.paypal.com/cz/cgi-bin/webscr?cmd=_flow&SESSION=mzfp0OTOkSGhDJh3VbUSSfmPU3NaQJZoErXsZ8USq7NlLw8cTM3Tb8gRe4y&dispatch=5885d80a13c0db1f8e263663d3faee8d5c97cbf3d75cb63effe5661cdf3adb6d)
+
+
+# Announcements
 
 NP announced, that TrackIR5 with serial numbers in range 152000 - 152914 are potentially defective. Please see their forum for details.
 
