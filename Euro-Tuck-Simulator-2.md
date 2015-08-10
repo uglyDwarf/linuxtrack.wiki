@@ -3,7 +3,7 @@
 
 use the GUI to set up the head tracking.
 
-Then, use the chmod command to create the virtual joystick. This is temporary and needs do be done permanently. I'll do that later.
+Then, use the chmod command to create the virtual joystick. This is temporary and needs do be done permanently. I'll do that later.  
 `chmod +0666 /dev/uinput`  
 
 Finally I used the ltr_pipe command to create the virtual joystick.
