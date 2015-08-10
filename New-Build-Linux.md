@@ -7,20 +7,20 @@ First of all, some prerequisites have to be installed - find them in your favour
 
 They include (names from Ubuntu, in other distros might differ a bit):
 
-`build-essential`
-`autotools-dev`
-`libtool`
-`libc6-dev-i386 (on amd64 arch)`
-`gcc-4.4-multilib (amd64 arch)`
-`gobjc`
-`libqt4-dev`
-`libqt4-opengl-dev`
-`libusb-1.0-0-dev`
-`libcwiid-dev`
-`zlib1g-dev`
-`libv4l-dev`
-`bison`
-`flex`
+`build-essential`  
+`autotools-dev`   
+`libtool`  
+`libc6-dev-i386 (on amd64 arch)`  
+`gcc-4.4-multilib (amd64 arch)`  
+`gobjc`  
+`libqt4-dev`  
+`libqt4-opengl-dev`  
+`libusb-1.0-0-dev`  
+`libcwiid-dev`  
+`zlib1g-dev`  
+`libv4l-dev`  
+`bison`  
+`flex`  
 
 Now lets assume you checked out sources from the repository into '/home/<username>/Code/linuxtrack' using this command
 
