@@ -14,18 +14,19 @@ Install the Qt, now create a build directory somewhere and copy libusb-1.0.8.tar
 
 Finally open terminal, go to the build directory and check out the linuxtrack itself using command:
 
-`git clone git@github.com:uglyDwarf/linuxtrack.git`
+`git clone git@github.com:uglyDwarf/linuxtrack.git`  
 Now the structure should look like this:
 
-...
-   build
-      michal                  - checked out from svn
-      libusb-1.0.8.tar.bz2    - you can download it from sourceforge
-      bulk_config_data.tar.gz - trackIR firmware
-      SDK                     - unpacked XPlane SDK
+`...`
+   `build`  
+      `michal                  - checked out from svn`  
+      `libusb-1.0.8.tar.bz2    - you can download it from sourceforge`  
+      `bulk_config_data.tar.gz - trackIR firmware`  
+      `SDK    `                 - unpacked XPlane SDK  
+
 
 Go to the michal directory and run:
 
-./mac_build
+`./mac_build`
 
 This should compile linuxtrack and create .dmg containing all that is needed. 
