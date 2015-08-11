@@ -20,7 +20,7 @@ They include (names from Ubuntu, in other distros might differ a bit):
 `zlib1g-dev`  
 `libv4l-dev`  
 `bison`  
-`flex`  
+`flex` 
 
 Now lets assume you checked out sources from the repository into '/home/<username>/Code/linuxtrack' using this command
 
@@ -44,7 +44,7 @@ It is possible that you'll see several warnings about re-linking libraries (they
 
 Now linuxtrack is installed along with the gui and you need to make it available... Add following to the .bashrc file (I assume your shell is bash)
 
-`export PATH=${PATH}:/home/<username>/Bin/ltr/bin`
+`export PATH=${PATH}:/home/<username>/Bin/ltr/bin/`
 
 This line makes linuxtrack binaries available without specifying full path to them.
 
