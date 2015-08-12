@@ -6,9 +6,11 @@ Please note, that compiling Linuxtrack for Mac is usually not necessary - you ca
 
 First of all, there are some prerequisites to download...
 
-    libusb-1.0.8.tar.bz2 - [http://sourceforge.net/projects/libusb/files/libusb-1.0/](http://sourceforge.net/projects/libusb/files/libusb-1.0/)
-    XPlane SDK 2.0.1 - [http://www.xsquawkbox.net/xpsdk/](http://www.xsquawkbox.net/xpsdk/)
-    Qt SDK for Mac (Qt Libraries should do too) - [http://qt.nokia.com/downloads ](http://qt.nokia.com/downloads )
+    libusb-1.0.8.tar.bz2  http://sourceforge.net/projects/libusb/files/libusb-1.0/
+
+    XPlane SDK 2.0.1  http://www.xsquawkbox.net/xpsdk/
+
+    Qt SDK for Mac  http://qt.nokia.com/downloads 
 
 Install the Qt, now create a build directory somewhere and copy libusb-1.0.8.tar.bz2, bulk_config_data.tar.gz and unpacked SDK there too.
 
