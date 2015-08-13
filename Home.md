@@ -2,8 +2,6 @@
 
 Linuxtrack is a software bringing head-tracking to Linux and Mac OS X. For that purpose you can utilize webcam, wiimote or TrackIR 2 to 5.
 
-At the moment, Linuxtrack is available in form of universal package, that should fit most linux distributions and .dmg package for MacOS X (go directly to Downloads page to get the package).
-
 Linuxtrack contains simple interface allowing you to incorporate it into your programs.
 
 Software utilizing linuxtrack include X Plane (via a plugin), FlightGear (ltr_pipe with a nasal script) and Wine games support is support is available too.
