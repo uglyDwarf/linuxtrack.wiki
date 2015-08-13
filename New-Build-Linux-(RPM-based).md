@@ -37,7 +37,7 @@ It is possible that you'll see several warnings about re-linking libraries (they
 
 Now linuxtrack is installed along with the gui and you need to make it available... Add following to the .bashrc file (I assume your shell is bash)
 
-`export PATH=${PATH}:/home/<username>/Bin/ltr/bin/`
+`export PATH=${PATH}:/home/<username>/bin/ltr/bin/`
 
 This line makes linuxtrack binaries available without specifying full path to them.
 
