@@ -9,17 +9,29 @@ This page is more a description of my build setup, but it should give you enough
 First of all, there are some prerequisites to download/install...
 
 Xcode
+
 Qt 4.8.4 https://download.qt.io/archive/qt/4.8/4.8.4/qt-mac-opensource-4.8.4.dmg
+
 Cmake http://www.cmake.org/download/
+
 XPSDK201.zip http://www.xsquawkbox.net/xpsdk/mediawiki/Download
+
 nsis-2.46.zip http://sourceforge.net/projects/nsis/files/NSIS%202/2.46/
+
 nsis-2.46-src.tar.bz2 http://sourceforge.net/projects/nsis/files/NSIS%202/2.46/
+
 scons-2.3.0.tar.gz http://sourceforge.net/projects/scons/files/scons/2.3.0/
+
 libusbx-1.0.16.tar.bz2 http://sourceforge.net/projects/libusb/files/libusb-1.0/
+
 liblo-0.28.tar.gz http://sourceforge.net/projects/liblo/files/liblo/0.28/
+
 opencv-2.4.6.1.tar.gz http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/
+
 wine-1.4.1.tar.bz2 http://ftp.winehq.org/pub/wine/source/1.4/wine-1.4.1.tar.bz2
+
 mxml-2.7.tar.gz https://www.msweet.org/files/project3/mxml-2.7.tar.gz
+
 cabextract-1.4.tar.gz http://www.cabextract.org.uk/cabextract-1.4.tar.gz
 
 First of all, you need to install Xcode - older versions had it on the Installation DVD, newer ones get it through the app store. Then install Qt and the CMake. The rest of the downloads should be copied to some directory, and then the Linuxtrack sources should be downloaded (e.g. git 'clone git@github.com:uglyDwarf/linuxtrack.git' ). The last step is to unzip the X-Plane SDK.
