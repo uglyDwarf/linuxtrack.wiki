@@ -8,6 +8,8 @@ First of all, some prerequisites have to be installed - find them in your favour
 They include (names from Ubuntu, in other distros might differ a bit):
 
 `build-essential`  
+`libmxml-dev`
+`opencv`
 `autotools-dev`   
 `libtool`  
 `libc6-dev-i386 (on amd64 arch)`  
