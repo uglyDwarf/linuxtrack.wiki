@@ -1,4 +1,5 @@
 # Euro Truck Simulator 2 
+# this is still a work in progress
 (Native Linux and possibly Mac)
 
 use the GUI to set up the head tracking.
