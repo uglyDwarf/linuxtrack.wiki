@@ -1,7 +1,7 @@
 How to install the universal Linuxtrack package
 
 Linuxtrack universal package can be used on distros, that aren't directly supported by means of native package.
-
+they can still be found at https://code.google.com/p/linux-track/ until new packages are uploaded
 Start by downloading the newest package from the Linuxtrack project home download page - choose the one that matches your distro's architecture. Also download the public key (new_pubkey.gpg).
 
 I assume you downloaded it to directory "Downloads" inside your home directory.
