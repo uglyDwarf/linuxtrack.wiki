@@ -1,9 +1,8 @@
 # Introduction
 
-Beginning with Linuxtrack 1.0 Beta 1 there is a new application called mickey - the virtual mouse. It allows to use your headtracker to control a mouse cursor (and using dedicated hardware (namely SmartNav4) you can also emulate clicks).
+Beginning with Linuxtrack 1.0 Beta 1 there is a new application called [mickey](https://github.com/uglyDwarf/mickey) - the virtual mouse. It allows to use your headtracker to control a mouse cursor (and using dedicated hardware (namely SmartNav4) you can also emulate clicks).
 
-For now, mickey is linux only, but MacOS version is coming soon.
-Details
+For now, mickey is linux only, but the development version works on OSX. If you want to use mickey on OSX compile it from [here](https://github.com/uglyDwarf/mickey).
 
 To enable mickey, you have to have access to the /dev/uinput file; there are several ways to achieve this goal and I'm still investigating which of them is the best.
 
