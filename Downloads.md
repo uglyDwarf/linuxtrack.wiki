@@ -1,3 +1,23 @@
-Downloads for the moments can be found on the old (now archived) site
+# Current version: Linuxtrack 0.99.13
+
+[Linux 32bit universal package](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.13-32.zip)
+
+[Linux 64bit universal package](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.13-64.zip)
+
+[MacOSX package](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.13.dmg)
+
+[Source package](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.13.tar.bz2)
+
+[Source package signature](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.13.sig)
+
+# Miscelaneous downloads
+
+[Public key](http://linuxtrack.eu/repositories/universal/new_pubkey.gpg) used to verify the package's authenticity.
+
+Key fingerprint: 7546 4AFF 0819 6C02 8537 EAF3 EF44 396A 9F27 60DC 
+
+***
+
+Old downloads can be found on the old (now archived) site
 
 https://code.google.com/p/linux-track/wiki/Downloads?tm=2
