@@ -1,4 +1,5 @@
 # Current version: Linuxtrack 0.99.14
+This is a bugfix release, improving stability of the Linuxtrack GUI and fixing TrackIR4 problems occurring in version 0.99.13.
 
 [Linux 32bit universal package](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.14-32.zip)
 
