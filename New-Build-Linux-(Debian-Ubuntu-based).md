@@ -31,10 +31,6 @@ Also decide where the linuxtrack should be installed using --prefix option; in t
 
 It is possible that you'll see several warnings about re-linking libraries (they happen when you have linuxtrack already installed) and one saying that libltr.la wasn't installed. You can safely ignore them.
 
-Now linuxtrack is installed along with the gui and you need to make it available... Add following to the .bashrc file (I assume your shell is bash)
-
-`export PATH=${PATH}:/home/<username>/Bin/ltr/bin/`
-
-This line makes linuxtrack binaries available without specifying full path to them.
+Now linuxtrack is installed along with the gui
 
 Last but not least - if you intend to use TrackIR, you'll have to install file 51-TIR.rules to your udev rules directory (might be /etc/udev/rules.d, but refer to your distro documentation). You can find this file in 'prefix/share/linuxtrack' directory. Then either restart udev service, or reboot the computer and replug the TrackIR.
