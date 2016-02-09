@@ -7,7 +7,7 @@ First of all, some prerequisites have to be installed - find them in your favour
 
 They include (names from Ubuntu, in other distros might differ a bit):
 
-`apt-get install build-essential automake libmxml-dev opencv-dev autotools-dev libtool 
+`apt-get install build-essential automake libmxml-dev libopencv-dev autotools-dev libtool 
 libc6-dev-i386 gcc-4.8-multilib gobjc libqt4-dev libqt4-opengl-dev
 libusb-1.0-0-dev libcwiid-dev zlib1g-dev libv4l-dev bison flex libopencv-core-dev libqtwebkit-dev
 wine-development ` 
