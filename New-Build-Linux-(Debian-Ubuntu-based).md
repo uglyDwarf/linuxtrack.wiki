@@ -9,7 +9,8 @@ They include (names from Ubuntu, in other distros might differ a bit):
 
 `apt-get install build-essential automake libmxml-dev opencv-dev autotools-dev libtool 
 libc6-dev-i386 gcc-4.8-multilib gobjc libqt4-dev libqt4-opengl-dev
-libusb-1.0-0-dev libcwiid-dev zlib1g-dev libv4l-dev bison flex libopencv-core-dev libqtwebkit-dev` 
+libusb-1.0-0-dev libcwiid-dev zlib1g-dev libv4l-dev bison flex libopencv-core-dev libqtwebkit-dev
+wine-development ` 
 
 Now lets assume you checked out sources from the repository into '/home/<username>/Code/linuxtrack' using this command
 
@@ -23,7 +24,7 @@ Also decide where the linuxtrack should be installed using --prefix option; in t
 
 `cd linuxtrack`
 
-`./configure  --with-xplane-sdk=/home/<username>/Code/SDK/CHeaders`
+`./configure  --with-xplane-sdk=/home/<username>/Code/SDK/CHeaders --with-wine-libs=-L/usr/lib/wine`
 
 `make -j`
 
