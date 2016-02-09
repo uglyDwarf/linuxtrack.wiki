@@ -7,23 +7,9 @@ First of all, some prerequisites have to be installed - find them in your favour
 
 They include (names from Ubuntu, in other distros might differ a bit):
 
-`build-essential`  
-`automake`   
-`libmxml-dev`   
-`opencv`   
-`autotools-dev`   
-`libtool`  
-`libc6-dev-i386 (on amd64 arch)`  
-`gcc-4.4-multilib (amd64 arch)`  
-`gobjc`  
-`libqt4-dev`  
-`libqt4-opengl-dev`  
-`libusb-1.0-0-dev`  
-`libcwiid-dev`  
-`zlib1g-dev`  
-`libv4l-dev`  
-`bison`  
-`flex` 
+`apt-get install build-essential automake libmxml-dev opencv-dev autotools-dev libtool 
+libc6-dev-i386 gcc-4.8-multilib gobjc libqt4-dev libqt4-opengl-dev
+libusb-1.0-0-dev libcwiid-dev zlib1g-dev libv4l-dev bison flex libopencv-core-dev libqtwebkit-dev` 
 
 Now lets assume you checked out sources from the repository into '/home/<username>/Code/linuxtrack' using this command
 
@@ -37,11 +23,11 @@ Also decide where the linuxtrack should be installed using --prefix option; in t
 
 `cd linuxtrack`
 
-`./configure --prefix=/home/<username>/Bin/ltr --with-xplane-sdk=/home/<username>/Code/SDK/CHeaders`
+`./configure  --with-xplane-sdk=/home/<username>/Code/SDK/CHeaders`
 
-`make`
+`make -j`
 
-`make install`
+`sudo checkinstall --pkgname=linuxtrack --fstrans=no --backup=no --pkgversion="$(date +%Y%m%d)-git" --deldoc=yes`
 
 It is possible that you'll see several warnings about re-linking libraries (they happen when you have linuxtrack already installed) and one saying that libltr.la wasn't installed. You can safely ignore them.
 
@@ -51,4 +37,4 @@ Now linuxtrack is installed along with the gui and you need to make it available
 
 This line makes linuxtrack binaries available without specifying full path to them.
 
-Last but not least - if you intend to use TrackIR, you'll have to install file 51-TIR.rules to your udev rules directory (might be /lib/udev/rules.d, but refer to your distro documentation). You can find this file in 'prefix/share/linuxtrack' directory. Then either restart udev service, or reboot the computer and replug the TrackIR.
+Last but not least - if you intend to use TrackIR, you'll have to install file 51-TIR.rules to your udev rules directory (might be /etc/udev/rules.d, but refer to your distro documentation). You can find this file in 'prefix/share/linuxtrack' directory. Then either restart udev service, or reboot the computer and replug the TrackIR.
