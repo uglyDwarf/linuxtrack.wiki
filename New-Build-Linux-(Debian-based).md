@@ -1,16 +1,15 @@
 # Introduction
 
-This page provides instructions how to build Linuxtrack on linux and Mac.
-Building and installing linuxtrack on Linux
+This page provides instructions how to build Linuxtrack on linux.
+## Building and installing linuxtrack on Linux
 
-First of all, some prerequisites have to be installed - find them in your favourite package manager.
+First of all, some prerequisites have to be installed - find them in your favorite package manager.
 
-They include (names from Ubuntu, in other distros might differ a bit):
+They include (names from Debian Jessie, in other distributions might differ a bit):
 
-`apt-get install build-essential automake libmxml-dev libopencv-dev autotools-dev libtool 
+`apt-get install build-essential git-core automake libmxml-dev libopencv-dev autotools-dev libtool 
 libc6-dev-i386 gcc-4.8-multilib gobjc libqt4-dev libqt4-opengl-dev
-libusb-1.0-0-dev libcwiid-dev zlib1g-dev libv4l-dev bison flex libopencv-core-dev libqtwebkit-dev
-wine-development ` 
+libusb-1.0-0-dev libcwiid-dev zlib1g-dev libv4l-dev bison flex libopencv-core-dev libqtwebkit-dev nsis` 
 
 Now lets assume you checked out sources from the repository into '/home/<username>/Code/linuxtrack' using this command
 
@@ -32,6 +31,6 @@ Also decide where the linuxtrack should be installed using --prefix option; in t
 
 It is possible that you'll see several warnings about re-linking libraries (they happen when you have linuxtrack already installed) and one saying that libltr.la wasn't installed. You can safely ignore them.
 
-Now linuxtrack is installed along with the gui
+Now linuxtrack is installed along with the GUI
 
 Last but not least - if you intend to use TrackIR, you'll have to install file 51-TIR.rules to your udev rules directory (might be /etc/udev/rules.d, but refer to your distro documentation). You can find this file in 'prefix/share/linuxtrack' directory. Then either restart udev service, or reboot the computer and replug the TrackIR.
