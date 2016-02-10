@@ -27,7 +27,8 @@ Also decide where the linuxtrack should be installed using --prefix option; in t
 
 `make -j`
 
-`sudo checkinstall --pkgname=linuxtrack --fstrans=no --backup=no --pkgversion="$(date +%Y%m%d)-git" --deldoc=yes`
+`sudo checkinstall --pkgname=linuxtrack --fstrans=no --backup=no \
+--pkgversion="$(date +%Y%m%d)-git" --deldoc=yes`
 
 It is possible that you'll see several warnings about re-linking libraries (they happen when you have linuxtrack already installed) and one saying that libltr.la wasn't installed. You can safely ignore them.
 
