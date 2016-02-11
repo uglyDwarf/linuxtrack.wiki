@@ -1,4 +1,18 @@
-# Current version: Linuxtrack 0.99.16
+# Current version: Linuxtrack 0.99.17
+Release fixing TrackIR firmware extraction on Linux.
+
+[Linux 32bit universal package](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.17-32.zip)
+
+[Linux 64bit universal package](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.17-64.zip)
+
+[MacOSX package](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.17.dmg)
+
+[Source package](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.17.tar.bz2)
+
+[Source package signature](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.17.sig)
+
+# Older releases
+## Linuxtrack 0.99.16
 Release fixing linuxtrack-wine absence in the Linux version of Linuxtrack.
 
 [Linux 32bit universal package](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.16-32.zip)
@@ -11,7 +25,6 @@ Release fixing linuxtrack-wine absence in the Linux version of Linuxtrack.
 
 [Source package signature](http://linuxtrack.eu/repositories/universal/linuxtrack-0.99.16.sig)
 
-# Older releases
 ## Linuxtrack 0.99.15
 This is a bugfix release, allowing direct download and extraction of Naturalpoint's TrackIR firmware (necessary for TrackIR operation) and associated files (mainly for Linuxtrack/Wine).
 
