@@ -18,7 +18,7 @@ Thank you,
 
 Michal
 
-[Donate via paypal](https://www.paypal.com/cz/cgi-bin/webscr?cmd=_flow&SESSION=mzfp0OTOkSGhDJh3VbUSSfmPU3NaQJZoErXsZ8USq7NlLw8cTM3Tb8gRe4y&dispatch=5885d80a13c0db1f8e263663d3faee8d5c97cbf3d75cb63effe5661cdf3adb6d)
+[Donate via paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=PG5JCXJVADGXS&lc=CZ&item_name=linuxtrack&item_number=gc&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
 
 
 # Announcements
