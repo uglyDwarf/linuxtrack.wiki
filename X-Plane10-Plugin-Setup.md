@@ -12,25 +12,25 @@ Last but not least - unlike other headtracking programs like freetrack, the GUI 
 
 # Joystick buttons setup #
 
-Joystick buttons are setup using _Buttons : Adv_ pane in the _Joystick & Equipment_ window, that is accesible through _Settings / Joystick, Keys & Equipment_ menu.
+Joystick buttons are setup using _Buttons : Adv_ pane in the _Joystick & Equipment_ window, that is accessible through _Settings / Joystick, Keys & Equipment_ menu.
 
-![http://linux-track.googlecode.com/files/JoyButtonsSetup1.png](http://linux-track.googlecode.com/files/JoyButtonsSetup1.png)
+![https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/JoyButtonsSetup1.png](https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/JoyButtonsSetup1.png)
 
 Press the desired joystick button, and now check the checkbox next to the tabs (under the mouse pointer in the screenshot above). An Open dialog will appear.
 
-![http://linux-track.googlecode.com/files/JoyButtonsSetup2.png](http://linux-track.googlecode.com/files/JoyButtonsSetup2.png)
+![https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/JoyButtonsSetup2.png](https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/JoyButtonsSetup2.png)
 
 Click the combobox in the upper part of the dialog and select **X System folder**.
 
-![http://linux-track.googlecode.com/files/JoyButtonsSetup3.png](http://linux-track.googlecode.com/files/JoyButtonsSetup3.png)
+![https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/JoyButtonsSetup3.png](https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/JoyButtonsSetup3.png)
 
 Select the linuxtrack line in the lower part of the dialog.
 
-![http://linux-track.googlecode.com/files/JoyButtonsSetup4.png](http://linux-track.googlecode.com/files/JoyButtonsSetup4.png)
+![https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/JoyButtonsSetup4.png](https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/JoyButtonsSetup4.png)
 
 Finally select the desired command (ltr\_run, ltr\_pause or ltr\_recenter).
 
-![http://linux-track.googlecode.com/files/JoyButtonsSetup5.png](http://linux-track.googlecode.com/files/JoyButtonsSetup5.png)
+![https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/JoyButtonsSetup5.png](https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/JoyButtonsSetup5.png)
 
 Repeat those steps and when done, just close the window and the new bindings should be active.
 
@@ -38,7 +38,7 @@ Repeat those steps and when done, just close the window and the new bindings sho
 
 Keyboard bindings are setup pretty much in the same way - use _Keys_ pane in the _Joystick & Equipment_ window, that is accessible through _Settings / Joystick, Keys & Equipment_ menu.
 
-![http://linux-track.googlecode.com/files/KeysSetup1.png](http://linux-track.googlecode.com/files/KeysSetup1.png)
+![https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/KeysSetup1.png](https://github.com/uglyDwarf/linuxtrack/blob/master/src/qt_gui/help/KeysSetup1.png)
 
 When you create or select key binding, use the checkbox next to the tabs and continue the same way as above.
 
