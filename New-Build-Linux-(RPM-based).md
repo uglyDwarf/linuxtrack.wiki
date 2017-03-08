@@ -1,6 +1,7 @@
 # Introduction
 
-This page provides instructions how to build Linuxtrack on GNU/Linux with a RPM based package management system
+This page provides instructions how to build Linuxtrack on GNU/Linux with a RPM based package management system; unless you have a reason to build Linuxtrack yourself, you should use the universal package for Linux that can be found here: https://github.com/uglyDwarf/linuxtrack/wiki/Downloads .
+Instructions to install the universal package are here: https://github.com/uglyDwarf/linuxtrack/wiki/universal-Linuxtrack-package .
 
 ***
 
