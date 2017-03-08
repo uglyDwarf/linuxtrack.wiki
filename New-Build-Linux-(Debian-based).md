@@ -1,6 +1,8 @@
 # Introduction
 
-This page provides instructions how to build Linuxtrack on linux.
+This page provides instructions how to build Linuxtrack on linux; unless you have a reason to build Linuxtrack yourself, you should use the universal package for Linux that can be found here: https://github.com/uglyDwarf/linuxtrack/wiki/Downloads .
+Instructions to install the universal package are here: https://github.com/uglyDwarf/linuxtrack/wiki/universal-Linuxtrack-package .
+
 ## Building and installing linuxtrack on Linux
 
 First of all, some prerequisites have to be installed - find them in your favorite package manager.
