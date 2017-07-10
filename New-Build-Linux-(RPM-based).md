@@ -12,7 +12,7 @@ the packages for Fedora 22 are as follows
 
 `dnf groupinstall "Development Tools" "Development Libraries"`
 
-`dnf install xorg-x11-util-macros libtool  glibc-devel.i686 gcc-x86_64-linux-gnu.x86_64  gcc-objc gcc-objc++ qt-devel cwiid-devel zlibrary libv4l-devel bison mxml-devel flex wine-devel.i686 opencv-devel mingw32-nsis qtwebkit-devel `
+`dnf install xorg-x11-util-macros libtool  glibc-devel.i686 gcc-x86_64-linux-gnu.x86_64  gcc-objc gcc-objc++ qt-devel cwiid-devel zlibrary libv4l-devel bison mxml-devel flex wine-devel.i686 opencv-devel mingw32-nsis qtwebkit-devel libusb-devel`
 
 Now lets assume you checked out sources from the repository into '/home/<username>/Code/linuxtrack' using this command
 
