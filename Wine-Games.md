@@ -31,4 +31,6 @@ Technically, any TrackIR enabled game, that runs in Wine should "just work" (TM)
 
 * Falcon4 Allied Force
 
+* DCS World (non-Steam tested)
+
 If some other game works, please leave edit the wiki
