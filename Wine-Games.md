@@ -33,4 +33,6 @@ Technically, any TrackIR enabled game, that runs in Wine should "just work" (TM)
 
 * DCS World (non-Steam tested)
 
+* Elite Dangerous
+
 If some other game works, please leave edit the wiki
