@@ -16,7 +16,7 @@ On starting ETS2 you should now see the linxtrack virtual joystick as a possible
 Exit ETS2 and edit the control file in the profile. Where it says look up/down use joy3.x or joy.y.
 
 `'controls_linux.sii':`  
-`config_lines[14]: "input j_look_lr `joy2.x`"`  
+```config_lines[14]: "input j_look_lr `joy2.x`"```
 
 Now restart ETS2. When you go to options/control you should see your head movements appear in the look left/right bar. You'll probably need to tweak the deadzone slider a bit.
 
