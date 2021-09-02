@@ -35,4 +35,6 @@ Technically, any TrackIR enabled game, that runs in Wine should "just work" (TM)
 
 * Elite Dangerous
 
+* Star Citizen
+
 If some other game works, please leave edit the wiki
