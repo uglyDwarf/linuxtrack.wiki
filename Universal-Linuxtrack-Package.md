@@ -1,10 +1,11 @@
-How to install the universal Linuxtrack package
+# How to install the universal Linuxtrack package
 
 Linuxtrack universal package can be used on distros, that aren't directly supported by means of native package.
-they can still be found at https://code.google.com/p/linux-track/ until new packages are uploaded
+The universal packages can be found at [the download section of the GitHub Wiki.](https://github.com/uglyDwarf/linuxtrack/wiki/Downloads) If desired, older packages may be found on the [Google Code Archive](https://code.google.com/archive/p/linux-track/downloads)
+
 Start by downloading the newest package from the Linuxtrack project home download page - choose the one that matches your distro's architecture. Also download the public key (new_pubkey.gpg).
 
-I assume you downloaded it to directory "Downloads" inside your home directory.
+The following instructions assume that you downloaded the .zip file into your Downloads folder in the home directory.
 
 Open up the terminal, go to the Downloads directory and unpack the package (adjust to the package version you actually downloaded):
 
@@ -43,7 +44,7 @@ Now the package can be safely installed:
 
 Instead of using sudo commmand you can login as root if it is a prefered way of obtaining root privileges on your distro. Just be sure you know what are you doing, since as root you can severely damage the system!
 
-Please note, that linuxtrack has to be installed in /opt, otherwise it is not going to work (at least not without changing LD_LIBRARY_PATH to let it find its libraries).
+**Please note, that linuxtrack has to be installed in /opt, otherwise it is not going to work (at least not without changing LD_LIBRARY_PATH to let it find its libraries).**
 
 When the package is installed, to make it a little bit convenient, let's make a link to the actual package:
 
@@ -73,26 +74,26 @@ libcwiid
 zlib1g
 libv4l
 
-Last thing to be done is to add linuxtrack to the path - add the following line towards the end of your .bashrc file(it is in your home directory):
+Last thing to be done is to add linuxtrack to the path - add the following line towards the end of your .bashrc file (usually located at ~/.bashrc):
 
 `PATH=${PATH}:/opt/linuxtrack/bin`
 
-Optionaly you can create a launchers for ltr_gui and wii_server using icons found at /opt/linuxtrack/share/pixmaps .
+Optionally you can create a launcher for ltr_gui and wii_server using icons found at /opt/linuxtrack/share/pixmaps .
 
 When done, close the terminal and start another one (this will load the new PATH setting) and start Linuxtrack GUI by this command:
 
-ltr_gui
+`ltr_gui`
 
 If you find yourself lost, just click the Help button and it should provide you with enough info to set the tracking up.
 Note for TrackIR users
 
-To access TrackIR, you have to have permission to do that; if you go to the /opt/linuxtrack-0.99.10/share/linuxtrack (assuming you installed version 0.99.10; for other versions please change the path accordingly), you'll find there file 99-TIR.rules containing udev rules granting you this permission. This file has to be installed to the /lib/udev/rules.d directory. The following command does that:
+To access TrackIR, you must have permission to do that; if you go to the `/opt/linuxtrack-0.99.10/share/linuxtrack` (assuming you installed version 0.99.10; for other versions please change the path accordingly), you'll find there file 99-TIR.rules containing udev rules granting you this permission. This file has to be installed to the `/lib/udev/rules.d` directory. The following command does that:
 
-sudo cp /opt/linuxtrack-0.99.10/share/linuxtrack/99-TIR.rules /lib/udev/rules.d
+`sudo cp /opt/linuxtrack-0.99.10/share/linuxtrack/99-TIR.rules /lib/udev/rules.d`
 
 Now either reboot the machine, or you can do it the linux-way:
 
-sudo service udev restart
+`sudo service udev restart`
 
 and then replug/plug-in the TrackIR and you are good to go.
 
