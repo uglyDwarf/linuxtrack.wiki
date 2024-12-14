@@ -37,4 +37,6 @@ Technically, any TrackIR enabled game, that runs in Wine should "just work" (TM)
 
 * Star Citizen
 
+* Enemy Engaged Comanche vs Hokum V1.16.2
+
 If some other game works, please leave edit the wiki
